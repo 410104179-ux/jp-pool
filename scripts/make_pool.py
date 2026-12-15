@@ -81,6 +81,11 @@ def clean(proxies, prefix, limit, seen_ips):
             continue
         seen_ips.add(ip)
         q = dict(p)
+        # VPN Gate client cert is a dummy self-signed SHA1 cert; username/
+        # password auth (vpn/vpn) does not need it, and stricter cores warn
+        # or drop the nodes over it. Strip cert/key, keep ca.
+        q.pop("cert", None)
+        q.pop("key", None)
         q["name"] = f"{prefix}-JP-{len(out) + 1:02d}-{ip.replace('.', '-')}"
         out.append(q)
         if len(out) >= limit:
