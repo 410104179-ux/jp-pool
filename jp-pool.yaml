@@ -80,10 +80,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-02-221-103-194-143
+- name: HOME-JP-02-121-2-124-153
   type: openvpn
-  server: 221.103.194.143
-  port: 1984
+  server: 121.2.124.153
+  port: 1517
   proto: tcp
   udp: false
   username: vpn
@@ -157,10 +157,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-03-112-68-215-53
+- name: HOME-JP-03-221-133-107-110
   type: openvpn
-  server: 112.68.215.53
-  port: 1609
+  server: 221.133.107.110
+  port: 1732
   proto: tcp
   udp: false
   username: vpn
@@ -234,10 +234,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-04-113-153-88-108
+- name: HOME-JP-04-59-138-218-10
   type: openvpn
-  server: 113.153.88.108
-  port: 1566
+  server: 59.138.218.10
+  port: 1767
   proto: tcp
   udp: false
   username: vpn
@@ -311,10 +311,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-05-111-106-171-215
+- name: HOME-JP-05-175-129-117-170
   type: openvpn
-  server: 111.106.171.215
-  port: 1941
+  server: 175.129.117.170
+  port: 1213
   proto: tcp
   udp: false
   username: vpn
@@ -388,10 +388,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-06-175-128-18-25
+- name: HOME-JP-06-36-12-228-153
   type: openvpn
-  server: 175.128.18.25
-  port: 1740
+  server: 36.12.228.153
+  port: 1418
   proto: tcp
   udp: false
   username: vpn
@@ -465,10 +465,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-07-126-221-250-49
+- name: HOME-JP-07-59-133-158-94
   type: openvpn
-  server: 126.221.250.49
-  port: 1621
+  server: 59.133.158.94
+  port: 992
   proto: tcp
   udp: false
   username: vpn
@@ -542,10 +542,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-08-126-214-255-206
+- name: HOME-JP-08-59-129-41-98
   type: openvpn
-  server: 126.214.255.206
-  port: 1394
+  server: 59.129.41.98
+  port: 1472
   proto: tcp
   udp: false
   username: vpn
@@ -619,10 +619,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-09-42-144-229-118
+- name: HOME-JP-09-125-29-103-65
   type: openvpn
-  server: 42.144.229.118
-  port: 1877
+  server: 125.29.103.65
+  port: 1299
   proto: tcp
   udp: false
   username: vpn
@@ -696,10 +696,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-10-111-99-88-67
+- name: HOME-JP-10-113-145-220-179
   type: openvpn
-  server: 111.99.88.67
-  port: 1756
+  server: 113.145.220.179
+  port: 1754
   proto: tcp
   udp: false
   username: vpn
@@ -773,10 +773,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-11-210-203-247-119
+- name: HOME-JP-11-165-100-185-11
   type: openvpn
-  server: 210.203.247.119
-  port: 1885
+  server: 165.100.185.11
+  port: 1241
   proto: tcp
   udp: false
   username: vpn
@@ -850,10 +850,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-12-14-133-57-43
+- name: HOME-JP-12-175-131-69-138
   type: openvpn
-  server: 14.133.57.43
-  port: 1634
+  server: 175.131.69.138
+  port: 1454
   proto: tcp
   udp: false
   username: vpn
@@ -927,9 +927,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-01-219-100-37-223
+- name: SPARE-JP-01-219-100-37-202
   type: openvpn
-  server: 219.100.37.223
+  server: 219.100.37.202
   port: 443
   proto: tcp
   udp: false
@@ -1004,9 +1004,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-02-219-100-37-167
+- name: SPARE-JP-02-219-100-37-113
   type: openvpn
-  server: 219.100.37.167
+  server: 219.100.37.113
   port: 443
   proto: tcp
   udp: false
@@ -1081,9 +1081,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-03-219-100-37-126
+- name: SPARE-JP-03-219-100-37-29
   type: openvpn
-  server: 219.100.37.126
+  server: 219.100.37.29
   port: 443
   proto: tcp
   udp: false
@@ -1158,9 +1158,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-04-219-100-37-198
+- name: SPARE-JP-04-219-100-37-203
   type: openvpn
-  server: 219.100.37.198
+  server: 219.100.37.203
   port: 443
   proto: tcp
   udp: false
