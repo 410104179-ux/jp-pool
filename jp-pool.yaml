@@ -80,10 +80,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-02-126-4-160-185
+- name: HOME-JP-02-219-28-138-78
   type: openvpn
-  server: 126.4.160.185
-  port: 1522
+  server: 219.28.138.78
+  port: 1462
   proto: tcp
   udp: false
   username: vpn
@@ -157,10 +157,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-03-153-195-131-41
+- name: HOME-JP-03-60-99-101-110
   type: openvpn
-  server: 153.195.131.41
-  port: 1283
+  server: 60.99.101.110
+  port: 1234
   proto: tcp
   udp: false
   username: vpn
@@ -234,10 +234,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-04-143-189-95-218
+- name: HOME-JP-04-220-109-55-183
   type: openvpn
-  server: 143.189.95.218
-  port: 1971
+  server: 220.109.55.183
+  port: 1768
   proto: tcp
   udp: false
   username: vpn
@@ -311,10 +311,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-05-116-94-255-212
+- name: HOME-JP-05-106-173-94-75
   type: openvpn
-  server: 116.94.255.212
-  port: 1946
+  server: 106.173.94.75
+  port: 1223
   proto: tcp
   udp: false
   username: vpn
@@ -388,10 +388,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-06-111-106-171-215
+- name: HOME-JP-06-153-134-150-194
   type: openvpn
-  server: 111.106.171.215
-  port: 1941
+  server: 153.134.150.194
+  port: 1397
   proto: tcp
   udp: false
   username: vpn
@@ -465,10 +465,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-07-125-29-103-65
+- name: HOME-JP-07-133-203-27-90
   type: openvpn
-  server: 125.29.103.65
-  port: 1299
+  server: 133.203.27.90
+  port: 1341
   proto: tcp
   udp: false
   username: vpn
@@ -542,10 +542,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-08-219-104-84-18
+- name: HOME-JP-08-124-219-214-107
   type: openvpn
-  server: 219.104.84.18
-  port: 1926
+  server: 124.219.214.107
+  port: 1475
   proto: tcp
   udp: false
   username: vpn
@@ -619,10 +619,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-09-36-13-32-229
+- name: HOME-JP-09-116-82-239-43
   type: openvpn
-  server: 36.13.32.229
-  port: 1209
+  server: 116.82.239.43
+  port: 1291
   proto: tcp
   udp: false
   username: vpn
@@ -696,10 +696,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-10-160-86-199-142
+- name: HOME-JP-10-114-19-166-236
   type: openvpn
-  server: 160.86.199.142
-  port: 1602
+  server: 114.19.166.236
+  port: 1903
   proto: tcp
   udp: false
   username: vpn
@@ -773,10 +773,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-11-106-177-117-146
+- name: HOME-JP-11-118-240-49-38
   type: openvpn
-  server: 106.177.117.146
-  port: 1531
+  server: 118.240.49.38
+  port: 1688
   proto: tcp
   udp: false
   username: vpn
@@ -850,10 +850,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-12-126-219-0-177
+- name: HOME-JP-12-110-131-199-23
   type: openvpn
-  server: 126.219.0.177
-  port: 1958
+  server: 110.131.199.23
+  port: 1404
   proto: tcp
   udp: false
   username: vpn
