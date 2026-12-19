@@ -3,10 +3,10 @@
 # Use behind a front proxy (dialer-proxy); direct use from
 # mainland China will mostly fail handshake interference.
 proxies:
-- name: HOME-JP-01-143-90-77-109
+- name: HOME-JP-01-223-132-148-35
   type: openvpn
-  server: 143.90.77.109
-  port: 1555
+  server: 223.132.148.35
+  port: 1538
   proto: tcp
   udp: false
   username: vpn
@@ -80,10 +80,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-02-219-109-207-164
+- name: HOME-JP-02-218-129-162-37
   type: openvpn
-  server: 219.109.207.164
-  port: 1416
+  server: 218.129.162.37
+  port: 1494
   proto: tcp
   udp: false
   username: vpn
@@ -157,10 +157,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-03-221-29-9-12
+- name: HOME-JP-03-114-182-32-198
   type: openvpn
-  server: 221.29.9.12
-  port: 1387
+  server: 114.182.32.198
+  port: 1545
   proto: tcp
   udp: false
   username: vpn
@@ -234,10 +234,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-04-60-95-108-59
+- name: HOME-JP-04-42-124-66-60
   type: openvpn
-  server: 60.95.108.59
-  port: 1394
+  server: 42.124.66.60
+  port: 1919
   proto: tcp
   udp: false
   username: vpn
@@ -311,10 +311,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-05-180-220-76-42
+- name: HOME-JP-05-58-189-70-11
   type: openvpn
-  server: 180.220.76.42
-  port: 1713
+  server: 58.189.70.11
+  port: 1942
   proto: tcp
   udp: false
   username: vpn
@@ -388,10 +388,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-06-223-133-135-144
+- name: HOME-JP-06-118-106-184-16
   type: openvpn
-  server: 223.133.135.144
-  port: 1378
+  server: 118.106.184.16
+  port: 1411
   proto: tcp
   udp: false
   username: vpn
@@ -465,10 +465,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-07-59-142-40-235
+- name: HOME-JP-07-128-28-108-203
   type: openvpn
-  server: 59.142.40.235
-  port: 1724
+  server: 128.28.108.203
+  port: 1234
   proto: tcp
   udp: false
   username: vpn
@@ -542,10 +542,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-08-118-156-137-250
+- name: HOME-JP-08-115-38-140-80
   type: openvpn
-  server: 118.156.137.250
-  port: 1253
+  server: 115.38.140.80
+  port: 1822
   proto: tcp
   udp: false
   username: vpn
@@ -619,10 +619,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-09-175-128-18-25
+- name: HOME-JP-09-113-153-86-227
   type: openvpn
-  server: 175.128.18.25
-  port: 1740
+  server: 113.153.86.227
+  port: 1291
   proto: tcp
   udp: false
   username: vpn
@@ -696,10 +696,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-10-60-109-54-100
+- name: HOME-JP-10-110-135-205-179
   type: openvpn
-  server: 60.109.54.100
-  port: 1296
+  server: 110.135.205.179
+  port: 1625
   proto: tcp
   udp: false
   username: vpn
@@ -773,10 +773,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-11-121-106-135-81
+- name: HOME-JP-11-133-218-25-217
   type: openvpn
-  server: 121.106.135.81
-  port: 1659
+  server: 133.218.25.217
+  port: 1702
   proto: tcp
   udp: false
   username: vpn
@@ -850,10 +850,10 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: HOME-JP-12-126-142-82-83
+- name: HOME-JP-12-114-19-166-236
   type: openvpn
-  server: 126.142.82.83
-  port: 1775
+  server: 114.19.166.236
+  port: 1903
   proto: tcp
   udp: false
   username: vpn
@@ -927,9 +927,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-01-219-100-37-103
+- name: SPARE-JP-01-219-100-37-222
   type: openvpn
-  server: 219.100.37.103
+  server: 219.100.37.222
   port: 443
   proto: tcp
   udp: false
@@ -1004,9 +1004,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-02-219-100-37-186
+- name: SPARE-JP-02-219-100-37-109
   type: openvpn
-  server: 219.100.37.186
+  server: 219.100.37.109
   port: 443
   proto: tcp
   udp: false
@@ -1081,9 +1081,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-03-219-100-37-184
+- name: SPARE-JP-03-219-100-37-223
   type: openvpn
-  server: 219.100.37.184
+  server: 219.100.37.223
   port: 443
   proto: tcp
   udp: false
@@ -1158,9 +1158,9 @@ proxies:
     -----END CERTIFICATE-----
 
     '
-- name: SPARE-JP-04-219-100-37-217
+- name: SPARE-JP-04-219-100-37-187
   type: openvpn
-  server: 219.100.37.217
+  server: 219.100.37.187
   port: 443
   proto: tcp
   udp: false
